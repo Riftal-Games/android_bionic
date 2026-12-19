@@ -1,3 +1,14 @@
+## About this repository
+
+This is [bmac](https://github.com/Riftal-Games/bmac)'s maintained copy of
+[minecraft-linux/android_bionic](https://github.com/minecraft-linux/android_bionic). bmac's engine,
+[bmac-core](https://github.com/Riftal-Games/bmac-core), builds from it. The code is the work of the original
+authors and contributors; bmac maintains this repository on its own and sends nothing back upstream.
+
+Licence: there is no licence file at the root. Each directory states its own, for example [libc/NOTICE](libc/NOTICE) and `libc/MODULE_LICENSE_BSD`.
+
+bmac's changes are the commits on the `bmac` branch, on top of upstream's `main` at `081b55b`.
+
 # bionic
 
 [bionic](https://en.wikipedia.org/wiki/Bionic_(software)) is Android's
